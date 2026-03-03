@@ -28,7 +28,7 @@ PY3 = sys.version_info[0] == 3
 
 
 install_requires = [
-    "Django>=1.6.2,<1.8",
+    "Django>=1.6.2,<6.1",
     "South==1.0.0",
     "django-compressor>=1.4",
     "django-libsass>=0.2",
@@ -37,7 +37,7 @@ install_requires = [
     "django-treebeard==2.0",
     "Pillow>=2.3.0",
     "beautifulsoup4>=4.3.2",
-    "html5lib==0.999",
+    "html5lib==0.999999999",
     "Unidecode>=0.04.14",
     "six>=1.7.0",
     'requests>=2.0.0',
